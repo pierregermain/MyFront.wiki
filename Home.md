@@ -1,0 +1,3 @@
+SASS TRICKS
+
+@extend .btn;
