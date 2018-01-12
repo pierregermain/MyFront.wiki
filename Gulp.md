@@ -1,4 +1,4 @@
-#Install Gulp in Project
+# Installing Gulp in Project
 
 ```
 # Install Globally first
