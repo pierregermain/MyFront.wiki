@@ -8,7 +8,7 @@ sudo apt install nodejs-legacy
 sudo npm install gulp -g
 sudo npm install --global gulp-cli
 
-# After that in you project run
+# After that in your project run
 npm install
 ```
 
