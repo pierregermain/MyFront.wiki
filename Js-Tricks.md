@@ -3,6 +3,7 @@
 ```
   ////////////////////////////////////////////////
   // Accessibility: Remove Aria Hidden (Slick Bug)
+  // JS Mutation Observer
   ////////////////////////////////////////////////
 
   var MutationObserver = window.MutationObserver || window.WebKitMutationObserver || window.MozMutationObserver;
