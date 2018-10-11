@@ -43,3 +43,10 @@ https://stackoverflow.com/questions/36817249/element-will-not-stay-centered-espe
   visibility: hidden; 
 }
 ```
+
+# Focus
+```
+[data-whatinput="keyboard"]& a:focus {
+  background-color: #fafafa;
+}
+```
