@@ -10,5 +10,8 @@
 
 @extend .btn;
 
-# Center Elements
+# Css Tricks
 
+## Center Elements
+
+https://stackoverflow.com/questions/36817249/element-will-not-stay-centered-especially-when-re-sizing-screen
