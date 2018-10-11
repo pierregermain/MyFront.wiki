@@ -15,3 +15,29 @@
 ## Center Elements
 
 https://stackoverflow.com/questions/36817249/element-will-not-stay-centered-especially-when-re-sizing-screen
+
+## WCAG
+
+```
+.visually-hidden { 
+  position: absolute; 
+  left: -10000px; 
+  top: auto; 
+  width: 1px; 
+  height: 1px; 
+  overflow: hidden; 
+}
+
+.visually-hidden:focus { 
+  left: 20px; 
+  width: auto; 
+  height: auto; 
+}
+	
+.display-none { 
+  display: none; 
+}
+.visibility-hidden { 
+  visibility: hidden; 
+}
+```
