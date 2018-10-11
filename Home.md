@@ -8,8 +8,10 @@
 
 # SASS TRICKS
 
+```
+%btn {}
 @extend .btn;
-
+```
 # Css Tricks
 
 ## Center Elements
