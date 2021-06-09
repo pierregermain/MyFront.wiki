@@ -7,4 +7,6 @@
 }
 ```
 
+Ejemplos para bootstrap:
+
 https://stackoverflow.com/questions/35993300/horizontally-scrollable-list-of-cards-in-bootstrap
