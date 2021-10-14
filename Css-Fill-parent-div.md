@@ -58,3 +58,10 @@ Then apply a position: absolute; and z-index: 1; CSS rule to the ::after HTML ps
  ```
 
 And now the anchor will expand to each side of the relative parent and your anchor text will remain in the same place. Don't forget the content:''; must be there for ::after to work.
+
+# Hide the text of anchor
+
+```
+.anchor-block-overlay {
+  text-indent: -9999px;
+```
