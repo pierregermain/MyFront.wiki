@@ -64,4 +64,5 @@ And now the anchor will expand to each side of the relative parent and your anch
 ```
 .anchor-block-overlay {
   text-indent: -9999px;
+}
 ```
