@@ -1,7 +1,10 @@
+# Bootstrap
+
 In bootstrap you can use streched-link
 https://getbootstrap.com/docs/5.1/helpers/stretched-link/
 
 
+# Manual
 
 Reference: https://www.skillsugar.com/how-to-make-an-anchor-link-fill-its-parent-element
 
