@@ -14,7 +14,7 @@
 ```
 # Css Tricks
 
-## Make equal height div
+## Make equal height columns
 
 ```
 my-div {
