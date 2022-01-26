@@ -23,6 +23,8 @@ my-div {
 }
 ```
 
+See also: https://stackoverflow.com/questions/19695784/how-can-i-make-bootstrap-columns-all-the-same-height
+
 ## Center Elements
 
 https://stackoverflow.com/questions/36817249/element-will-not-stay-centered-especially-when-re-sizing-screen
