@@ -14,6 +14,15 @@
 ```
 # Css Tricks
 
+## Make equal height div
+
+```
+my-div {
+    margin-bottom: -99999px;
+    padding-bottom: 99999px;
+}
+``
+
 ## Center Elements
 
 https://stackoverflow.com/questions/36817249/element-will-not-stay-centered-especially-when-re-sizing-screen
