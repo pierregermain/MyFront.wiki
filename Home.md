@@ -1,13 +1,14 @@
-#Breakpoints
+# Breakpoints
 
-```
-xs 0     mobile
-sm  576
-md  768  tablet
-lg  992
-xl  1200 desktop
-xxl 1400
-```
+| break  |  px |  name |
+|---|---|---|
+|xs |0    | mobile|
+|sm  |576||
+|md  |768 | tablet |
+|lg  |992||
+|xl  |1200| desktop|
+|xxl| 1400| |
+
 
 # Chrome Debugging
 
