@@ -13,8 +13,13 @@
 ```
 // Mobile
 @include media-breakpoint-down(md) {}
+
+// Tablet
+@include media-breakpoint-between(sm,xl) {}
+
 //  Tablet and Desktop
 @include media-breakpoint-up(md) {}
+
 //  Desktop
 @include media-breakpoint-up(xl) {}
 ```
