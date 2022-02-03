@@ -10,6 +10,15 @@
 |xxl| 1400| |
 
 
+```
+// Mobile
+@include media-breakpoint-down(md) {}
+//  Tablet and Desktop
+@include media-breakpoint-up(md) {}
+//  Desktop
+@include media-breakpoint-up(xl) {}
+```
+
 # Chrome Debugging
 
 [part 1](https://www.telerik.com/blogs/improve-your-debugging-skills-with-chrome-devtools)
