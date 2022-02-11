@@ -1,0 +1,28 @@
+```
+// ---------------
+// Full width hack
+// ---------------
+// Improve Layout Builder UI
+.layout.layout-builder__layout {
+  &.section-is-fullwidth {
+    width: 96.4vw;
+    position: relative;
+    margin-left: -48.2vw;
+    margin-top: 1rem;
+    left: 50%;
+  }
+}
+// Layout Fixes
+.layout:not(.layout-builder__layout) {
+  &.section-is-fullwidth {
+    padding-top: 1rem;
+    width: 100vw;
+    position: relative;
+    margin-left: -50vw;
+    margin-top: 2rem;
+    left: 50%;
+    justify-content: center;
+  }
+}
+
+```
