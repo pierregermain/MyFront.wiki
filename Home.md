@@ -24,6 +24,12 @@
 @include media-breakpoint-up(xl) {}
 ```
 
+# Dimensions to test
+
+ - 1440px
+ - 768px
+ - 376px
+
 # Chrome Debugging
 
 [part 1](https://www.telerik.com/blogs/improve-your-debugging-skills-with-chrome-devtools)
