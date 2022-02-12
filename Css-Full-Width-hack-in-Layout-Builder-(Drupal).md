@@ -26,3 +26,33 @@
 }
 
 ```
+
+Breakpoints
+
+```
+
+
+// & Desktop
+@include media-breakpoint-between(sm,xll) {
+}
+
+// & tablet
+@include media-breakpoint-down(sm) {
+}
+
+// & Mobile
+@include media-breakpoint-down(md) {
+}
+```
+
+Media queries
+
+```
+//Media queries
+$grid-breakpoints: (
+  sm: 576px,
+  md: 768px,
+  xll: 1348px
+);
+
+```
