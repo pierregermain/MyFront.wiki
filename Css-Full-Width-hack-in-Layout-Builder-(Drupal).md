@@ -37,7 +37,7 @@ Breakpoints
 }
 
 // & tablet
-@include media-breakpoint-down(sm) {
+@include media-breakpoint-down(lg) {
 }
 
 // & Mobile
@@ -52,6 +52,7 @@ Media queries
 $grid-breakpoints: (
   sm: 576px,
   md: 768px,
+  lg: 1024px,
   xll: 1348px
 );
 
