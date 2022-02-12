@@ -33,7 +33,7 @@ Breakpoints
 
 
 // & Desktop
-@include media-breakpoint-between(sm,xll) {
+@include media-breakpoint-between(lg,xll) {
 }
 
 // & tablet
