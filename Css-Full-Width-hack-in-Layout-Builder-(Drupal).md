@@ -30,30 +30,34 @@
 Breakpoints
 
 ```
-
-
-// & Desktop
-@include media-breakpoint-between(lg,xll) {
-}
-
-// & tablet
-@include media-breakpoint-down(lg) {
-}
-
-// & Mobile
-@include media-breakpoint-down(md) {
-}
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1200px,
+  xll: 1348px,
+  xxl: 1400px
+);
 ```
+
 
 Media queries
 
 ```
-//Media queries
-$grid-breakpoints: (
-  sm: 576px,
-  md: 768px,
-  lg: 1024px,
-  xll: 1348px
-);
+// Desktop
+@include media-breakpoint-between(lg,xll) {
+}
+// Tablet
+@include media-breakpoint-down(lg) {
+}
+@include media-breakpoint-down(md) {
+}
+// Mobile
+@include media-breakpoint-down(sm) {
+}
+
 
 ```
+
+
