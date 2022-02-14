@@ -33,11 +33,11 @@ Breakpoints
 
 
 // & Desktop
-@include media-breakpoint-between(lg,xll) {
+@include media-breakpoint-between(sm,xll) {
 }
 
 // & tablet
-@include media-breakpoint-down(lg) {
+@include media-breakpoint-down(sm) {
 }
 
 // & Mobile
