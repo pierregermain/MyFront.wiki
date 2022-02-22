@@ -65,7 +65,7 @@ Media queries
 ```
 img {
   object-fit: cover;
-  object-position: 100% 0;
+  object-position: 100% 50%;
 }
 ```
 
