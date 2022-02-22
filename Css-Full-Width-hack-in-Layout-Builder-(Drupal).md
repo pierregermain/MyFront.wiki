@@ -60,4 +60,13 @@ Media queries
 
 ```
 
+# Mantener proporciones de las imágenes con zoom a la parte derecha de la imagen
+
+```
+img {
+  object-fit: cover;
+  object-position: 100% 0;
+}
+```
+
 
