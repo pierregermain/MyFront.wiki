@@ -64,6 +64,7 @@ Media queries
 
 ```
 img {
+  min-height: 300px;
   object-fit: cover;
   object-position: 100% 50%;
 }
