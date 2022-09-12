@@ -13,15 +13,19 @@
 ```
 // Mobile
 @include media-breakpoint-down(md) {}
+@media (max-width: 767.98px) {}
 
 // Tablet
 @include media-breakpoint-between(sm,xl) {}
+@media (min-width: 576px) and (max-width: 991.98px) { ... }
 
 //  Tablet and Desktop
 @include media-breakpoint-up(md) {}
 
 //  Desktop
 @include media-breakpoint-up(xl) {}
+@media (min-width: 1200px) { ... }
+
 ```
 
 # Dimensions to test
